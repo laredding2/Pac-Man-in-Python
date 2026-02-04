@@ -30,8 +30,8 @@ A faithful recreation of the classic 1980 arcade game built with Python and Pyga
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/pacman-python.git
-   cd pacman-python
+   git clone https://github.com/laredding2/Pac-Man-in-Python.git
+   cd Pac-Man-in-Python
    ```
 
 2. Install dependencies:
@@ -41,7 +41,7 @@ A faithful recreation of the classic 1980 arcade game built with Python and Pyga
 
 3. Run the game:
    ```bash
-   python pacman.py
+   python "Pac-Man in Python.py"
    ```
 
 ## Controls
@@ -78,8 +78,9 @@ Ghosts alternate between **Scatter** mode (heading to their corner) and **Chase*
 
 ```
 pacman-python/
-├── pacman.py      # Main game file
-└── README.md      # This file
+├── Pac-Man in Python.py      # Main game file
+└── README.md                 # This file
+└── LICENSE.md                # MIT License file
 ```
 
 ## Technical Details
@@ -91,7 +92,7 @@ pacman-python/
 
 ## Customization
 
-You can modify the game by editing constants at the top of `pacman.py`:
+You can modify the game by editing constants at the top of `Pac-Man in Python.py`:
 
 ```python
 TILE_SIZE = 24      # Size of each maze tile
@@ -99,6 +100,14 @@ FPS = 60            # Game frame rate
 ```
 
 Ghost behavior can be tweaked by modifying the `Ghost` class chase targets and timing values in the `Game` class.
+
+## To-Do List
+
+- Add a cheat menu.
+- Make the game look prettier.
+- Compile the project into a Windows binary.
+- Optimize the project.
+
 
 ## License
 
